@@ -1,8 +1,8 @@
-import RegisterForm from "../compenents/auth/RegisterForm";
-import AnimatedBackground from "../compenents/ui/AnimatedBackground";
-import ThemeToggle from "../compenents/auth/ThemeToggle";
-import LanguageSelector from "../compenents/auth/LanguageSelector";
-import MedicalIllustration from "../compenents/ui/MedicalIllustration";
+import RegisterForm from "../components/auth/RegisterForm";
+import AnimatedBackground from "../components/ui/AnimatedBackground";
+import ThemeToggle from "../components/auth/ThemeToggle";
+import LanguageSelector from "../components/auth/LanguageSelector";
+import MedicalIllustration from "../components/ui/MedicalIllustration";
 
 function Register({
   goToLogin,
