@@ -24,6 +24,10 @@ function BloodTestAnalysis({ goToDashboard }) {
       setError("Please select a valid image.");
       return;
     }
+        if (file.size > 10 * 1024 * 1024) {
+      setError("The image is too large (maximum 10 MB).");
+      return;
+    }
 
     setSelectedImage(file);
 
